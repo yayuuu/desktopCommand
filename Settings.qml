@@ -4,6 +4,7 @@ import qs.Common
 import qs.Widgets
 import qs.Modules.Plugins
 import QtQuick.Controls.Material
+import qs.DCommon.Widgets
 
 
 PluginSettings {
@@ -76,7 +77,7 @@ PluginSettings {
                 wrapMode: Text.WordWrap
             }
 
-            DankTextField {
+            DTextField {
                 id: commandField
                 width: parent.width
                 height: 40
@@ -107,7 +108,7 @@ PluginSettings {
                 wrapMode: Text.WordWrap
             }
 
-            DankTextField {
+            DTextField {
                 id: timeoutField
                 width: parent.width
                 height: 40
@@ -179,7 +180,7 @@ PluginSettings {
                 opacity: autoRefreshToggle.checked ? 1.0 : 0.2
             }
 
-            DankTextField {
+            DTextField {
                 id: intervalField
                 width: parent.width
                 height: 40
@@ -197,7 +198,7 @@ PluginSettings {
             }
         }
 
-        DankButton {
+        DButton {
             text: I18n.tr("Save command settings")
             width: parent.width
             onClicked: {
